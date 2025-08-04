@@ -5,51 +5,101 @@
 }
 body {
   font-family: 'Segoe UI', sans-serif;
-  line-height: 1.6;
-  background: #f5f5f5;
-  color: #333;
-  padding: 20px;
+  background: #0e0f2e;
+  color: white;
 }
 header {
-  background: #333;
-  color: white;
+  background: #14152f;
   padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
 }
 nav ul {
-  list-style: none;
   display: flex;
-  justify-content: space-around;
+  gap: 20px;
+  list-style: none;
 }
-nav ul li a {
+nav a {
   color: white;
   text-decoration: none;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #ff00ff;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+.hero .intro {
+  max-width: 500px;
+}
+.hero .highlight {
+  color: #ff00ff;
+}
+.hero .btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff00ff, #00f2ff);
+  padding: 10px 20px;
+  margin-top: 15px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.hero-img {
+  max-width: 250px;
 }
 section {
-  padding: 40px 0;
+  padding: 60px 20px;
+  text-align: center;
 }
-.project-card {
-  background: white;
+.skills-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.skill {
+  background: #1f1f3f;
   padding: 20px;
-  margin: 10px 0;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  min-width: 100px;
+}
+.projects img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 10px;
+}
+form {
+  max-width: 500px;
+  margin: auto;
 }
 form input, form textarea {
   width: 100%;
   margin: 10px 0;
-  padding: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
 }
 button {
-  padding: 10px 20px;
-  background: #333;
-  color: white;
+  background: linear-gradient(90deg, #ff00ff, #00f2ff);
   border: none;
+  padding: 12px 24px;
+  color: white;
+  border-radius: 8px;
   cursor: pointer;
 }
-button:hover {
-  background: #555;
-}
-@media (max-width: 768px) {
-  nav ul {
-    flex-direction: column;
-  }
+footer {
+  background: #14152f;
+  text-align: center;
+  padding: 20px;
 }
